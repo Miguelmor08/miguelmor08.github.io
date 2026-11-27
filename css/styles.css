@@ -1,65 +1,54 @@
 /* Reinicio basico para que todos los elementos partan de la misma base. */
-body:not(.pagina-formularios),
-body:not(.pagina-formularios) * {
-  box-sizing: border-box;
-  margin: 0;
+body:not(.pagina-formularios), body:not(.pagina-formularios) * {
+  box-sizing: border-box; margin: 0;
   padding: 0;
 }
 
-/* Colores generales elegidos: texto azul oscuro y fondo azul claro. */
+/* Da fondo claro y texto oscuro al resto de páginas. */
 body:not(.pagina-formularios) {
-  background: linear-gradient(135deg, #f0f7ff, #dcecff);
-  color: #17324d;
-  font-family: Arial, sans-serif;
-  line-height: 1.5;
+  background: linear-gradient(135deg, #f0f7ff, #dcecff); color: #17324d;
+  font-family: Arial, sans-serif; line-height: 1.5;
   padding: 1rem;
 }
 
 /* El nombre del alumno usa un degradado de la misma gama que el fondo. */
 #alumno {
-  background: linear-gradient(90deg, #dcecff, #b8d8f5);
-  border: 1px solid #8bb8df;
-  border-radius: 0.5rem;
-  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #dcecff, #b8d8f5); border: 1px solid #8bb8df;
+  border-radius: 0.5rem; margin-bottom: 1rem;
   padding: 1rem;
 }
 
 /* Clase compartida por la cabecera y el pie del horario. */
-.cabecera,
-.pie {
-  background-color: rgb(220, 236, 255);
-  border: 1px solid rgb(139, 184, 223);
-  margin-bottom: 1rem;
-  padding: 1rem;
+.cabecera, .pie {
+  background-color: rgb(220, 236, 255); border: 1px solid rgb(139, 184, 223);
+  margin-bottom: 1rem; padding: 1rem;
 }
 
-.cabecera nav a,
-.pie a {
+/* Separa los enlaces del horario. */
+.cabecera nav a, .pie a {
   margin-right: 1rem;
 }
 
 /* Tabla del horario con bordes sencillos y texto centrado. */
 #tabla-horario {
-  border-collapse: collapse;
-  margin: 1rem 0;
+  border-collapse: collapse; margin: 1rem 0;
   width: 100%;
 }
 
+/* Destaca el título del horario. */
 #tabla-horario caption {
-  font-size: 1.25rem;
-  font-weight: bold;
+  font-size: 1.25rem; font-weight: bold;
   margin-bottom: 0.5rem;
 }
 
-#tabla-horario th,
-#tabla-horario td {
-  border: 1px solid #526b82;
-  padding: 0.6rem;
+/* Marca las celdas del horario. */
+#tabla-horario th, #tabla-horario td {
+  border: 1px solid #526b82; padding: 0.6rem;
   text-align: center;
 }
 
-#tabla-horario thead,
-#tabla-horario tfoot {
+/* Marca el encabezado y el pie de la tabla. */
+#tabla-horario thead, #tabla-horario tfoot {
   background-color: #c5ddf4;
 }
 
@@ -68,221 +57,399 @@ body:not(.pagina-formularios) {
   background-color: rgb(66, 196, 150);
 }
 
+/* Marca el módulo de desarrollo web. */
 .desarrollo-web {
   background-color: rgb(76, 190, 220);
 }
 
+/* Marca el módulo de seguridad. */
 .seguridad {
   background-color: rgb(245, 137, 78);
 }
 
+/* Marca el módulo de aplicaciones web. */
 .aplicaciones-web {
   background-color: rgb(232, 126, 183);
 }
 
+/* Marca el módulo de servicios en red. */
 .servicios-red {
   background-color: rgb(158, 133, 220);
 }
 
+/* Marca la asignatura de inglés. */
 .ingles {
   background-color: rgb(246, 205, 91);
 }
 
+/* Marca el módulo de proyecto. */
 .proyecto {
   background-color: rgb(132, 199, 105);
 }
 
+/* Marca el módulo de empleabilidad. */
 .empleabilidad {
   background-color: rgb(224, 151, 103);
 }
 
 /* Color de recreo expresado en el formato OKLCH. */
 .recreo {
-  background-color: oklch(78% 0.16 330);
-  font-weight: bold;
+  background-color: oklch(78% 0.16 330); font-weight: bold;
 }
 
 /* La portada usa rojo y negro, sin cambiar los estilos del resto de paginas. */
 body#inicio {
-  background: #111111;
-  color: #ffffff;
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-  padding: 0;
+  background: #111111; color: #ffffff;
+  display: flex; flex-direction: column;
+  min-height: 100vh; padding: 0;
 }
 
+/* Da fondo rojo a la cabecera de la portada. */
 body#inicio header {
-  background-color: #c62828;
-  color: #ffffff;
+  background-color: #c62828; color: #ffffff;
   text-align: center;
 }
 
+/* Mantiene el nombre del alumno en rojo en la portada. */
 body#inicio #alumno {
-  background: linear-gradient(90deg, #b71c1c, #e53935);
-  border: 0;
-  border-radius: 0;
-  color: #ffffff;
-  font-size: 1.25rem;
-  font-weight: normal;
-  margin: 0;
-  padding: 1rem;
+  background: linear-gradient(90deg, #b71c1c, #e53935); border: 0;
+  border-radius: 0; color: #ffffff;
+  font-size: 1.25rem; font-weight: normal;
+  margin: 0; padding: 1rem;
 }
 
+/* Da fondo oscuro al menú principal. */
 body#inicio nav {
-  background-color: #111111;
-  padding: 0.4rem;
+  background-color: #111111; padding: 0.4rem;
 }
 
+/* Quita las viñetas del menú principal. */
 body#inicio nav ul {
   list-style: none;
 }
 
+/* Coloca los enlaces del menú en línea. */
 body#inicio nav li {
-  display: inline;
-  margin: 0 0.6rem;
+  display: inline; margin: 0 0.6rem;
 }
 
+/* Da contraste a los enlaces de la portada. */
 body#inicio nav a {
-  color: #ffffff;
-  font-size: 0.8rem;
+  color: #ffffff; font-size: 0.8rem;
   text-decoration: none;
 }
 
+/* Centra el contenido de bienvenida. */
 body#inicio main {
-  background-color: #1b1b1b;
-  border-radius: 0.5rem;
-  box-shadow: 0 1px 6px #0000001a;
-  flex: 1;
-  margin: 1rem auto;
-  max-width: 1100px;
-  min-height: 300px;
-  padding: 1.5rem;
-  text-align: center;
-  width: calc(100% - 2rem);
+  background-color: #1b1b1b; border-radius: 0.5rem;
+  box-shadow: 0 1px 6px #0000001a; flex: 1;
+  margin: 1rem auto; max-width: 1100px;
+  min-height: 300px; padding: 1.5rem;
+  text-align: center; width: calc(100% - 2rem);
 }
 
+/* Ajusta el título de bienvenida. */
 body#inicio main h2 {
-  color: #ffffff;
-  font-size: 1.1rem;
+  color: #ffffff; font-size: 1.1rem;
   margin-bottom: 0.5rem;
 }
 
+/* Ajusta el texto de bienvenida. */
 body#inicio main p {
-  color: #eeeeee;
-  font-size: 0.9rem;
+  color: #eeeeee; font-size: 0.9rem;
 }
 
 /* Muestra la foto del instituto centrada en el panel de bienvenida. */
 body#inicio main img {
-  display: block;
-  height: auto;
-  margin: 1rem auto 0;
-  max-width: 100px;
+  display: block; height: auto;
+  margin: 1rem auto 0; max-width: 100px;
   width: 100%;
 }
 
+/* Da fondo rojo al pie de la portada. */
 body#inicio footer {
-  background-color: #c62828;
-  color: #ffffff;
-  margin-top: 0;
-  padding: 0.75rem;
+  background-color: #c62828; color: #ffffff;
+  margin-top: 0; padding: 0.75rem;
   text-align: center;
 }
 
-/* Recupera el espacio de lectura despues del reinicio general. */
-body:not(.pagina-formularios) main,
-body:not(.pagina-formularios) footer {
+/* Separa el contenido principal y el pie. */
+body:not(.pagina-formularios) main, body:not(.pagina-formularios) footer {
   margin-top: 1rem;
 }
 
+/* Reduce el espacio de la tabla en pantallas pequeñas. */
 @media (max-width: 700px) {
-  #tabla-horario th,
-  #tabla-horario td {
-    padding: 0.25rem;
-    font-size: 0.8rem;
+  /* Mantiene legible el horario en móviles. */
+  #tabla-horario th, #tabla-horario td {
+    padding: 0.25rem; font-size: 0.8rem;
   }
 }
 
+/* Da fondo y espacio a los formularios del restaurante. */
 body.pagina-formularios form {
-  background-color: #1b1b1b;
-  border: 1px solid #c62828;
-  border-radius: 0.5rem;
-  color: #ffffff;
-  font-family: Arial, sans-serif;
-  line-height: 1.5;
-  margin: 1rem 0;
-  max-width: 52rem;
+  background-color: #1b1b1b; border: 1px solid #c62828;
+  border-radius: 0.5rem; color: #ffffff;
+  font-family: Arial, sans-serif; line-height: 1.5;
+  margin: 1rem 0; max-width: 52rem;
   padding: 1.25rem;
 }
 
+/* Separa las preguntas del formulario. */
 body.pagina-formularios form p {
   margin-bottom: 0.9rem;
 }
 
+/* Enmarca los grupos de campos. */
 body.pagina-formularios form fieldset {
-  border: 1px solid #c62828;
-  margin-bottom: 1rem;
+  border: 1px solid #c62828; margin-bottom: 1rem;
   padding: 1rem;
 }
 
+/* Destaca el nombre de cada grupo. */
 body.pagina-formularios form legend {
-  color: #ef5350;
-  font-weight: bold;
+  color: #ef5350; font-weight: bold;
   padding: 0 0.4rem;
 }
 
+/* Coloca las etiquetas encima de sus campos. */
 body.pagina-formularios form label {
-  display: block;
-  margin-bottom: 0.25rem;
+  display: block; margin-bottom: 0.25rem;
 }
 
-body.pagina-formularios form input:not([type="radio"]):not([type="checkbox"]),
-body.pagina-formularios form select,
-body.pagina-formularios form textarea {
-  background-color: #111111;
-  border: 1px solid #666666;
-  border-radius: 0.25rem;
-  color: #ffffff;
-  font: inherit;
-  max-width: 100%;
-  padding: 0.55rem;
-  width: 100%;
+/* Da formato a los campos de texto y selección. */
+body.pagina-formularios form input:not([type="radio"]):not([type="checkbox"]), body.pagina-formularios form select, body.pagina-formularios form textarea {
+  background-color: #111111; border: 1px solid #666666;
+  border-radius: 0.25rem; color: #ffffff;
+  font: inherit; max-width: 100%;
+  padding: 0.55rem; width: 100%;
 }
 
-body.pagina-formularios form input[type="radio"],
-body.pagina-formularios form input[type="checkbox"] {
-  accent-color: #c62828;
-  margin-right: 0.3rem;
+/* Colorea los controles de opción. */
+body.pagina-formularios form input[type="radio"], body.pagina-formularios form input[type="checkbox"] {
+  accent-color: #c62828; margin-right: 0.3rem;
 }
 
-body.pagina-formularios form input[type="radio"] + label,
-body.pagina-formularios form input[type="checkbox"] + label {
-  display: inline;
-  margin-right: 1rem;
+/* Mantiene juntas las opciones y sus etiquetas. */
+body.pagina-formularios form input[type="radio"] + label, body.pagina-formularios form input[type="checkbox"] + label {
+  display: inline; margin-right: 1rem;
 }
 
+/* Indenta las listas de opciones. */
 body.pagina-formularios form ul {
-  margin: 0.5rem 0;
-  padding-left: 1.5rem;
+  margin: 0.5rem 0; padding-left: 1.5rem;
 }
 
+/* Destaca los botones de envío. */
 body.pagina-formularios form button {
-  background-color: #c62828;
-  border: 1px solid #c62828;
-  border-radius: 0.25rem;
-  color: #ffffff;
-  cursor: pointer;
-  font: inherit;
-  margin: 0 0.5rem 0.5rem 0;
-  padding: 0.55rem 1rem;
+  background-color: #c62828; border: 1px solid #c62828;
+  border-radius: 0.25rem; color: #ffffff;
+  cursor: pointer; font: inherit;
+  margin: 0 0.5rem 0.5rem 0; padding: 0.55rem 1rem;
 }
 
+/* Diferencia el botón para borrar el formulario. */
 body.pagina-formularios form button[type="reset"] {
   background-color: #111111;
 }
 
+/* Resalta el campo que está activo. */
 body.pagina-formularios form :is(input, select, textarea, button):focus-visible {
-  outline: 2px solid #ef5350;
-  outline-offset: 2px;
+  outline: 2px solid #ef5350; outline-offset: 2px;
+}
+
+/* Da color distinto a cada bloque de la inscripción. */
+section[aria-labelledby="inscripcion"] form fieldset {
+  border: 1px solid #999999; margin-bottom: 0.45rem;
+  padding: 0.5rem;
+}
+
+/* Colorea los datos personales en gris. */
+section[aria-labelledby="inscripcion"] form fieldset:first-of-type {
+  background-color: #bbbbbb;
+}
+
+/* Colorea la forma de acceso en melocotón. */
+section[aria-labelledby="inscripcion"] form fieldset:nth-of-type(2) {
+  background-color: #f2c29c;
+}
+
+/* Colorea los documentos en rosa apagado. */
+section[aria-labelledby="inscripcion"] form fieldset:nth-of-type(3) {
+  background-color: #b67e7f;
+}
+
+/* Mantiene compactos los títulos de grupo. */
+section[aria-labelledby="inscripcion"] form legend {
+  color: #111111; font-size: 0.8rem;
+  font-weight: normal;
+}
+
+/* Alinea etiquetas y campos en filas. */
+section[aria-labelledby="inscripcion"] form > fieldset:first-of-type > p {
+  align-items: center; display: grid;
+  gap: 0.25rem 0.35rem; grid-template-columns: max-content minmax(0, 1fr) max-content minmax(0, 1fr) max-content minmax(0, 1fr);
+}
+
+/* Usa etiquetas pequeñas y compactas. */
+section[aria-labelledby="inscripcion"] form label {
+  display: inline; font-size: 0.75rem;
+  margin: 0;
+}
+
+/* Deja los campos de ambos formularios con fondo claro. */
+section[aria-labelledby="inscripcion"] form input:not([type="radio"]):not([type="checkbox"]), section[aria-labelledby="inscripcion"] form select, section[aria-labelledby="cuestionario"] form input:not([type="radio"]):not([type="checkbox"]), section[aria-labelledby="cuestionario"] form select, section[aria-labelledby="cuestionario"] form textarea {
+  background-color: #ffffff; border: 1px solid #aaaaaa;
+  border-radius: 0; color: #111111;
+  max-width: 100%; padding: 0.2rem 0.35rem;
+}
+
+/* Reduce el tamaño de los campos de inscripción. */
+section[aria-labelledby="inscripcion"] form input:not([type="radio"]):not([type="checkbox"]), section[aria-labelledby="inscripcion"] form select {
+  font-size: 0.75rem; padding: 0.15rem;
+}
+
+/* Quita las viñetas y compacta las opciones de acceso. */
+section[aria-labelledby="inscripcion"] form ul {
+  list-style: none; padding-left: 0.9rem;
+}
+
+/* Reduce los campos de texto complementarios. */
+section[aria-labelledby="inscripcion"] form ul input:not([type="radio"]):not([type="checkbox"]) {
+  width: 7rem;
+}
+
+/* Deja los botones sencillos como en el ejemplo. */
+section[aria-labelledby="inscripcion"] form button {
+  background-color: #eeeeee; border: 1px solid #999999;
+  border-radius: 0; color: #111111;
+}
+
+/* Mantiene claro el botón para borrar la inscripción. */
+section[aria-labelledby="inscripcion"] form button[type="reset"] {
+  background-color: #eeeeee;
+}
+
+/* Quita el panel oscuro de los formularios de prácticas. */
+section[aria-labelledby="inscripcion"] form, section[aria-labelledby="cuestionario"] form {
+  background: transparent; border: 0;
+  border-radius: 0; padding: 0;
+}
+
+/* Ajusta el tamaño y el texto de cada formulario de prácticas. */
+section[aria-labelledby="inscripcion"] form {
+  color: #111111; font-size: 0.85rem;
+  line-height: 1.25; max-width: 34rem;
+}
+
+/* Ajusta el ancho y color del cuestionario. */
+section[aria-labelledby="cuestionario"] form {
+  color: #211c12; max-width: 42rem;
+}
+
+/* Separa las preguntas de los formularios de prácticas. */
+section[aria-labelledby="inscripcion"] form p {
+  margin-bottom: 0.45rem;
+}
+
+/* Da espacio entre los campos del cuestionario. */
+section[aria-labelledby="cuestionario"] form p {
+  margin-bottom: 0.55rem;
+}
+
+/* Deja los bordes interiores discretos. */
+section[aria-labelledby="cuestionario"] form fieldset {
+  border: 0; margin-bottom: 1rem;
+  padding: 1rem;
+}
+
+/* Pinta los datos personales en ocre y redondea el bloque. */
+section[aria-labelledby="cuestionario"] form > fieldset:first-of-type {
+  background-color: #cc9d4d; border-radius: 2rem;
+  box-shadow: 0.5rem 0.65rem 0.5rem #d8b46f;
+}
+
+/* Pinta la información adicional en naranja. */
+section[aria-labelledby="cuestionario"] form > fieldset:nth-of-type(2) {
+  background-color: #fac05c; border-radius: 2rem;
+  box-shadow: 0.5rem 0.65rem 0.5rem #c6a05a;
+}
+
+/* Evita fondos y sombras en los grupos anidados. */
+section[aria-labelledby="cuestionario"] form fieldset fieldset {
+  background: transparent; box-shadow: none;
+  margin: 0.5rem 0; padding: 0.5rem;
+}
+
+/* Coloca los títulos de grupo a la derecha. */
+section[aria-labelledby="cuestionario"] form legend {
+  color: #211c12; font-weight: normal;
+  font-style: italic;
+  font-size: 0.85rem; text-align: right;
+  width: 100%;
+}
+
+/* Alinea los datos personales como en el modelo. */
+section[aria-labelledby="cuestionario"] form > fieldset:first-of-type > p {
+  align-items: center; display: grid;
+  gap: 0.25rem 0.5rem; grid-template-columns: minmax(8rem, 11rem) minmax(0, 22rem);
+}
+
+/* Alinea las instrucciones del cuestionario. */
+section[aria-labelledby="cuestionario"] form label {
+  color: #211c12; font-weight: bold;
+  text-align: right;
+}
+
+/* Mantiene las opciones junto a sus etiquetas. */
+section[aria-labelledby="cuestionario"] form input[type="radio"] + label, section[aria-labelledby="cuestionario"] form input[type="checkbox"] + label {
+  display: inline; margin-right: 0.5rem;
+  text-align: left;
+}
+
+/* Coloca la lista de componentes al lado de su texto. */
+section[aria-labelledby="cuestionario"] form > fieldset:nth-of-type(2) > p:first-of-type {
+  align-items: center; display: grid;
+  gap: 0.5rem; grid-template-columns: minmax(0, 1fr) 7rem;
+}
+
+/* Deja el área de explicación ancha y legible. */
+section[aria-labelledby="cuestionario"] form textarea {
+  display: block; max-width: 29rem;
+  width: 100%;
+}
+
+/* Centra y redondea los botones marrones. */
+section[aria-labelledby="cuestionario"] form > p:last-child {
+  display: flex; gap: 0.5rem;
+  justify-content: center;
+}
+
+/* Iguala el tamaño de los botones del cuestionario. */
+section[aria-labelledby="cuestionario"] form button {
+  background-color: #665029; border: 1px solid #665029;
+  border-radius: 2rem; flex: 0 1 17rem;
+}
+
+/* Mantiene marrón también el botón de cancelar. */
+section[aria-labelledby="cuestionario"] form button[type="reset"] {
+  background-color: #665029;
+}
+
+/* Mantiene los campos en una columna en móviles. */
+@media (max-width: 600px) {
+  /* Apila las filas de la inscripción. */
+  section[aria-labelledby="inscripcion"] form > fieldset:first-of-type > p {
+    grid-template-columns: max-content minmax(0, 1fr);
+  }
+
+  /* Apila los datos personales del cuestionario. */
+  section[aria-labelledby="cuestionario"] form > fieldset:first-of-type > p {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Alinea las etiquetas cuando hay poco espacio. */
+  section[aria-labelledby="cuestionario"] form label {
+    text-align: left;
+  }
 }
