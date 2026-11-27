@@ -1,12 +1,13 @@
 /* Reinicio basico para que todos los elementos partan de la misma base. */
-* {
+body:not(.pagina-formularios),
+body:not(.pagina-formularios) * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
 /* Colores generales elegidos: texto azul oscuro y fondo azul claro. */
-body {
+body:not(.pagina-formularios) {
   background: linear-gradient(135deg, #f0f7ff, #dcecff);
   color: #17324d;
   font-family: Arial, sans-serif;
@@ -190,8 +191,8 @@ body#inicio footer {
 }
 
 /* Recupera el espacio de lectura despues del reinicio general. */
-main,
-footer {
+body:not(.pagina-formularios) main,
+body:not(.pagina-formularios) footer {
   margin-top: 1rem;
 }
 
@@ -201,4 +202,87 @@ footer {
     padding: 0.25rem;
     font-size: 0.8rem;
   }
+}
+
+body.pagina-formularios form {
+  background-color: #1b1b1b;
+  border: 1px solid #c62828;
+  border-radius: 0.5rem;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  margin: 1rem 0;
+  max-width: 52rem;
+  padding: 1.25rem;
+}
+
+body.pagina-formularios form p {
+  margin-bottom: 0.9rem;
+}
+
+body.pagina-formularios form fieldset {
+  border: 1px solid #c62828;
+  margin-bottom: 1rem;
+  padding: 1rem;
+}
+
+body.pagina-formularios form legend {
+  color: #ef5350;
+  font-weight: bold;
+  padding: 0 0.4rem;
+}
+
+body.pagina-formularios form label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+body.pagina-formularios form input:not([type="radio"]):not([type="checkbox"]),
+body.pagina-formularios form select,
+body.pagina-formularios form textarea {
+  background-color: #111111;
+  border: 1px solid #666666;
+  border-radius: 0.25rem;
+  color: #ffffff;
+  font: inherit;
+  max-width: 100%;
+  padding: 0.55rem;
+  width: 100%;
+}
+
+body.pagina-formularios form input[type="radio"],
+body.pagina-formularios form input[type="checkbox"] {
+  accent-color: #c62828;
+  margin-right: 0.3rem;
+}
+
+body.pagina-formularios form input[type="radio"] + label,
+body.pagina-formularios form input[type="checkbox"] + label {
+  display: inline;
+  margin-right: 1rem;
+}
+
+body.pagina-formularios form ul {
+  margin: 0.5rem 0;
+  padding-left: 1.5rem;
+}
+
+body.pagina-formularios form button {
+  background-color: #c62828;
+  border: 1px solid #c62828;
+  border-radius: 0.25rem;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  margin: 0 0.5rem 0.5rem 0;
+  padding: 0.55rem 1rem;
+}
+
+body.pagina-formularios form button[type="reset"] {
+  background-color: #111111;
+}
+
+body.pagina-formularios form :is(input, select, textarea, button):focus-visible {
+  outline: 2px solid #ef5350;
+  outline-offset: 2px;
 }
