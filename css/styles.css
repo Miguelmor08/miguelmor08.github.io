@@ -1,5 +1,13 @@
-/* Reinicio basico para que todos los elementos partan de la misma base. */
-body:not(.pagina-formularios), body:not(.pagina-formularios) * {
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&family=Roboto:wght@400;700&display=swap");
+
+/* Usa los iconos descargados desde Google Fonts. */
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined"; font-weight: normal;
+  font-style: normal; line-height: 1; vertical-align: middle;
+}
+
+/* Aplica el reinicio básico a todos los elementos desde el comienzo de la hoja. */
+* {
   box-sizing: border-box; margin: 0;
   padding: 0;
 }
@@ -7,7 +15,7 @@ body:not(.pagina-formularios), body:not(.pagina-formularios) * {
 /* Da fondo claro y texto oscuro al resto de páginas. */
 body:not(.pagina-formularios) {
   background: linear-gradient(135deg, #f0f7ff, #dcecff); color: #17324d;
-  font-family: Arial, sans-serif; line-height: 1.5;
+  font-family: "Roboto", Arial, sans-serif; line-height: 1.5;
   padding: 1rem;
 }
 
@@ -27,6 +35,23 @@ body:not(.pagina-formularios) {
 /* Separa los enlaces del horario. */
 .cabecera nav a, .pie a {
   margin-right: 1rem;
+}
+
+/* Quita el subrayado de los enlaces situados dentro de los menús. */
+nav a {
+  text-decoration: none;
+}
+
+/* Marca con un círculo las listas no ordenadas que no forman parte de menús. */
+body:not(.pagina-formularios) main ul {
+  list-style-type: circle; padding-left: 1.5rem;
+}
+
+/* Da formato común al contenedor del restaurante. */
+.contenedor-restaurante {
+  border: 1px solid #8bb8df; border-radius: 0.5rem;
+  margin: 0 auto; max-width: 75rem;
+  overflow: hidden;
 }
 
 /* Tabla del horario con bordes sencillos y texto centrado. */
@@ -95,6 +120,61 @@ body:not(.pagina-formularios) {
 /* Color de recreo expresado en el formato OKLCH. */
 .recreo {
   background-color: oklch(78% 0.16 330); font-weight: bold;
+}
+
+/* Alterna el fondo de las filas del horario del restaurante. */
+.horario-restaurante tbody tr:nth-child(even) {
+  background-color: #eef6ff;
+}
+
+/* Resalta una fila del horario al pasar el cursor por encima. */
+.horario-restaurante tbody tr:hover {
+  background-color: oklch(86% 0.08 250);
+  transition: background-color 0.2s ease;
+}
+
+/* Da formato centrado y con bordes a las tablas del restaurante. */
+.horario-restaurante {
+  border-collapse: collapse; margin: 1rem auto;
+  max-width: 40rem; width: 90%;
+}
+
+/* Destaca el título de la tabla del restaurante. */
+.horario-restaurante caption {
+  font-size: 1.25rem; font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+/* Define los bordes y el centrado de las celdas del restaurante. */
+.horario-restaurante th, .horario-restaurante td {
+  border: 1px solid #526b82; padding: 0.6rem;
+  text-align: center;
+}
+
+/* Aplica el color de encabezado y pie a la tabla del restaurante. */
+.horario-restaurante thead, .horario-restaurante tfoot {
+  background-color: #c5ddf4;
+}
+
+/* Mantiene centrado el contenido de las páginas del restaurante. */
+.contenedor-restaurante header, .contenedor-restaurante main, .contenedor-restaurante footer {
+  text-align: center;
+}
+
+/* Ajusta las imágenes y los enlaces de las páginas del restaurante. */
+.contenedor-restaurante main img {
+  display: block; height: auto;
+  margin: 1rem auto; max-width: 40rem;
+  width: 100%;
+}
+
+.contenedor-restaurante main article, .contenedor-restaurante main section {
+  margin: 1rem auto; max-width: 50rem;
+}
+
+.contenedor-restaurante main ul, .contenedor-restaurante main ol {
+  display: inline-block; margin: 0.5rem auto;
+  text-align: left;
 }
 
 /* La portada usa rojo y negro, sin cambiar los estilos del resto de paginas. */
